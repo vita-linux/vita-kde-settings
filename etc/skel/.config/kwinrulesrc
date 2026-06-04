@@ -1,0 +1,10 @@
+[06d287c0-e4fd-4574-a7c2-0d28047177ed]
+Description=DaVinci Resolve main window always with titlebar and frame
+noborderrule=2
+types=1
+wmclass=resolve
+wmclassmatch=1
+
+[General]
+count=1
+rules=06d287c0-e4fd-4574-a7c2-0d28047177ed

@@ -1,0 +1,11 @@
+[Favorites-org.kde.plasma.kickoff.favorites.instance-29-a6b7731c-772e-40df-b90c-f453cd875256]
+ordering=applications:org.kde.discover.desktop,applications:tolitica.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-29-global]
+ordering=applications:org.kde.discover.desktop,applications:tolitica.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-a6b7731c-772e-40df-b90c-f453cd875256]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
