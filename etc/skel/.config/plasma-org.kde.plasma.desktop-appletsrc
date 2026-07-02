@@ -20,7 +20,7 @@ wallpaperplugin=org.kde.image
 arrangement=1
 
 [Containments][690][Wallpaper][org.kde.image][General]
-Image=file:///home/liveuser/.config/variety/Downloaded/wallhaven_nature/wallhaven-exk2g8.jpg
+Image=file:///usr/share/wallpapers/wallhaven_68/contents/images/1920x1080.png
 
 [Containments][691]
 activityId=
