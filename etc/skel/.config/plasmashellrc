@@ -1,8 +1,9 @@
-[PlasmaViews][Panel 664]
+[PlasmaViews][Panel 691]
 floating=1
 panelVisibility=0
+shell=org.kde.plasma.desktop
 
-[PlasmaViews][Panel 664][Defaults]
+[PlasmaViews][Panel 691][Defaults]
 thickness=36
 
 [Updates]

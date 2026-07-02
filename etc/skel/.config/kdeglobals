@@ -135,15 +135,19 @@ ForegroundVisited=155,89,182
 [General]
 AccentColor=24,232,236
 BrowserApplication=vivaldi-stable.desktop
-ColorSchemeHash=2c3f86428c11011a7c64ee1e7f47c274d498ff10
+ColorSchemeHash=9d38eb71ded8ff549da26d57d7cbab9164da243a
 LastUsedCustomAccentColor=24,232,236
 UseSystemBell=true
 
+[Icons]
+Theme=breeze-dark
+
 [KDE]
-LookAndFeelPackage=xrayDark.desktop
+LookAndFeelPackage=vita7z.desktop
 ShowDeleteCommand=true
 contrast=4
 frameContrast=0.2
+widgetStyle=Windows
 
 [KFileDialog Settings]
 Allow Expansion=false
@@ -165,6 +169,9 @@ View Style=Simple
 [PreviewSettings]
 EnableRemoteFolderThumbnail=false
 MaximumRemoteSize=0
+
+[Sounds]
+Theme=oxygen
 
 [WM]
 activeBackground=39,44,49

@@ -5,7 +5,7 @@ RightButton;NoModifier=org.kde.contextmenu
 [ActionPlugins][1]
 RightButton;NoModifier=org.kde.contextmenu
 
-[Containments][663]
+[Containments][690]
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
 activityId=a6b7731c-772e-40df-b90c-f453cd875256
@@ -16,17 +16,13 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
-[Containments][663][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][663][General]
+[Containments][690][General]
 arrangement=1
 
-[Containments][663][Wallpaper][org.kde.image][General]
-Image=file:///usr/share/wallpapers/xray-kde-themes-wallpapers/tolitica-antivirus-1.png
+[Containments][690][Wallpaper][org.kde.image][General]
+Image=file:///home/liveuser/.config/variety/Downloaded/wallhaven_nature/wallhaven-exk2g8.jpg
 
-[Containments][664]
+[Containments][691]
 activityId=
 formfactor=2
 immutability=1
@@ -35,44 +31,47 @@ location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
-[Containments][664][Applets][665]
+[Containments][691][Applets][692]
 immutability=1
 plugin=org.kde.plasma.kickoff
 
-[Containments][664][Applets][665][Configuration]
+[Containments][691][Applets][692][Configuration]
 popupHeight=509
 popupWidth=647
 
-[Containments][664][Applets][665][Configuration][/Configuration/General]
-icon=/usr/share/icons/xray-plasma-icons/xray.svg
+[Containments][691][Applets][692][Configuration][/Configuration/General]
+icon=/usr/share/icons/vita-plasma-icons/vita7z-logo.png
 
-[Containments][664][Applets][665][Configuration][General]
+[Containments][691][Applets][692][Configuration][General]
 favoritesPortedToKAstats=true
-icon=/usr/share/icons/xray-plasma-icons/xray.svg
+icon=/usr/share/icons/vita-plasma-icons/vita7z-logo.png
 
-[Containments][664][Applets][665][Configuration][Shortcuts]
+[Containments][691][Applets][692][Configuration][Shortcuts]
 global=Alt+F1
 
-[Containments][664][Applets][666]
+[Containments][691][Applets][692][Shortcuts]
+global=Alt+F1
+
+[Containments][691][Applets][693]
 immutability=1
 plugin=org.kde.plasma.icontasks
 
-[Containments][664][Applets][666][Configuration][General]
-launchers=applications:systemsettings.desktop,file:///usr/share/applications/org.kde.dolphin.desktop,applications:vivaldi-stable.desktop,applications:tolitica.desktop,applications:sublime_text.desktop
+[Containments][691][Applets][693][Configuration][General]
+launchers=applications:systemsettings.desktop,file:///usr/share/applications/org.kde.dolphin.desktop,applications:tolitica.desktop,applications:brave-origin.desktop
 
-[Containments][664][Applets][667]
+[Containments][691][Applets][694]
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][664][Applets][668]
+[Containments][691][Applets][695]
 immutability=1
 plugin=org.kde.plasma.pager
 
-[Containments][664][Applets][669]
+[Containments][691][Applets][696]
 immutability=1
 plugin=org.kde.plasma.marginsseparator
 
-[Containments][664][Applets][670]
+[Containments][691][Applets][697]
 activityId=
 formfactor=0
 immutability=1
@@ -83,99 +82,99 @@ popupHeight=432
 popupWidth=432
 wallpaperplugin=org.kde.image
 
-[Containments][664][Applets][670][Applets][671]
-immutability=1
-plugin=org.kde.plasma.vault
-
-[Containments][664][Applets][670][Applets][672]
+[Containments][691][Applets][697][Applets][698]
 immutability=1
 plugin=org.kde.kdeconnect
 
-[Containments][664][Applets][670][Applets][673]
+[Containments][691][Applets][697][Applets][699]
 immutability=1
-plugin=org.kde.plasma.cameraindicator
+plugin=org.kde.plasma.vault
 
-[Containments][664][Applets][670][Applets][674]
-immutability=1
-plugin=org.kde.plasma.clipboard
-
-[Containments][664][Applets][670][Applets][675]
-immutability=1
-plugin=org.kde.plasma.devicenotifier
-
-[Containments][664][Applets][670][Applets][676]
-immutability=1
-plugin=org.kde.plasma.manage-inputmethod
-
-[Containments][664][Applets][670][Applets][677]
-immutability=1
-plugin=org.kde.plasma.notifications
-
-[Containments][664][Applets][670][Applets][678]
-immutability=1
-plugin=org.kde.plasma.keyboardindicator
-
-[Containments][664][Applets][670][Applets][679]
-immutability=1
-plugin=org.kde.plasma.weather
-
-[Containments][664][Applets][670][Applets][680]
+[Containments][691][Applets][697][Applets][700]
 immutability=1
 plugin=org.kde.kscreen
 
-[Containments][664][Applets][670][Applets][681]
+[Containments][691][Applets][697][Applets][701]
+immutability=1
+plugin=org.kde.plasma.cameraindicator
+
+[Containments][691][Applets][697][Applets][702]
+immutability=1
+plugin=org.kde.plasma.clipboard
+
+[Containments][691][Applets][697][Applets][703]
+immutability=1
+plugin=org.kde.plasma.devicenotifier
+
+[Containments][691][Applets][697][Applets][704]
+immutability=1
+plugin=org.kde.plasma.keyboardindicator
+
+[Containments][691][Applets][697][Applets][705]
 immutability=1
 plugin=org.kde.plasma.keyboardlayout
 
-[Containments][664][Applets][670][Applets][682]
+[Containments][691][Applets][697][Applets][706]
+immutability=1
+plugin=org.kde.plasma.manage-inputmethod
+
+[Containments][691][Applets][697][Applets][707]
 immutability=1
 plugin=org.kde.plasma.networkmanagement
 
-[Containments][664][Applets][670][Applets][683]
+[Containments][691][Applets][697][Applets][708]
 immutability=1
-plugin=org.kde.plasma.volume
+plugin=org.kde.plasma.notifications
 
-[Containments][664][Applets][670][Applets][683][Configuration][General]
-migrated=true
-
-[Containments][664][Applets][670][Applets][684]
+[Containments][691][Applets][697][Applets][709]
 immutability=1
 plugin=org.kde.plasma.printmanager
 
-[Containments][664][Applets][670][Applets][687]
+[Containments][691][Applets][697][Applets][710]
 immutability=1
-plugin=org.kde.plasma.bluetooth
+plugin=org.kde.plasma.volume
 
-[Containments][664][Applets][670][Applets][688]
+[Containments][691][Applets][697][Applets][710][Configuration][General]
+migrated=true
+
+[Containments][691][Applets][697][Applets][711]
+immutability=1
+plugin=org.kde.plasma.weather
+
+[Containments][691][Applets][697][Applets][714]
 immutability=1
 plugin=org.kde.plasma.battery
 
-[Containments][664][Applets][670][Applets][689]
+[Containments][691][Applets][697][Applets][715]
 immutability=1
 plugin=org.kde.plasma.brightness
 
-[Containments][664][Applets][670][Applets][690]
+[Containments][691][Applets][697][Applets][716]
+immutability=1
+plugin=org.kde.plasma.bluetooth
+
+[Containments][691][Applets][697][Applets][717]
 immutability=1
 plugin=org.kde.plasma.mediacontroller
 
-[Containments][664][Applets][670][General]
-extraItems=org.kde.plasma.vault,org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume,org.kde.plasma.printmanager
-knownItems=org.kde.plasma.vault,org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume,org.kde.plasma.printmanager
+[Containments][691][Applets][697][General]
+extraItems=org.kde.kdeconnect,org.kde.plasma.vault,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.networkmanagement,org.kde.plasma.notifications,org.kde.plasma.printmanager,org.kde.plasma.volume,org.kde.plasma.weather
+knownItems=org.kde.kdeconnect,org.kde.plasma.vault,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.keyboardindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.networkmanagement,org.kde.plasma.notifications,org.kde.plasma.printmanager,org.kde.plasma.volume,org.kde.plasma.weather
 
-[Containments][664][Applets][685]
+[Containments][691][Applets][712]
 immutability=1
 plugin=org.kde.plasma.digitalclock
 
-[Containments][664][Applets][685][Configuration]
+[Containments][691][Applets][712][Configuration]
 popupHeight=400
 popupWidth=560
 
-[Containments][664][Applets][686]
+[Containments][691][Applets][713]
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
-[Containments][664][General]
-AppletOrder=665;666;667;668;669;670;685;686
+[Containments][691][General]
+AppletOrder=692;693;694;695;696;697;712;713
 
 [ScreenMapping]
 itemsOnDisabledScreens=
