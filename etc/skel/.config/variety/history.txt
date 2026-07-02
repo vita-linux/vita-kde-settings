@@ -1,4 +1,3 @@
-0
-/home/liveuser/.config/variety/Downloaded/wallhaven_nature/wallhaven-exk2g8.jpg
-/home/liveuser/.config/variety/Downloaded/wallhaven_animals/wallhaven-md2mjk.jpg
-/usr/share/wallpapers/xray-kde-themes-wallpapers/tolitica-antivirus-1.png
+version https://git-lfs.github.com/spec/v1
+oid sha256:a2f7264e0b80fc9296faa0931fdbb6f9dd4386615a84dccfe99ad00c8d486816
+size 237

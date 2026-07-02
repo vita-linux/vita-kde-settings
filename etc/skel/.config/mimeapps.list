@@ -1,10 +1,3 @@
-[Added Associations]
-audio/mpeg=org.strawberrymusicplayer.strawberry.desktop;
-image/x-xcf=gimp.desktop;
-
-[Default Applications]
-audio/mpeg=org.strawberrymusicplayer.strawberry.desktop;
-image/x-xcf=gimp.desktop;
-text/html=vivaldi-stable.desktop
-x-scheme-handler/http=vivaldi-stable.desktop
-x-scheme-handler/https=vivaldi-stable.desktop
+version https://git-lfs.github.com/spec/v1
+oid sha256:9fd5061da897c61cd5b3c16dea652b4f651fc8f0caa43ce5bd9016763a45022f
+size 335
